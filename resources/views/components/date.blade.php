@@ -1,0 +1,1 @@
+@props(['name','label','required'=>false])<div class="component-field"><label for="{{ $name }}">{{ $label }}</label><input id="{{ $name }}" name="{{ $name }}" type="datetime-local" value="{{ old($name,$value ?? '') }}" @required($required) {{ $attributes }}>@error($name)<span class="field-error">{{ $message }}</span>@enderror</div>

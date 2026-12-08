@@ -1,0 +1,1 @@
+@props(['id','title','destructive'=>false])<dialog id="{{ $id }}" {{ $attributes->class(['confirm-dialog']) }}><div><h2>{{ $title }}</h2>{{ $slot }}<button type="button" class="small-button" data-modal-close>Cancel</button></div></dialog>

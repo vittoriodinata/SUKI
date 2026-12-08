@@ -1,0 +1,1 @@
+<a href="https://wa.me/{{ config('services.support.whatsapp') }}?text={{ urlencode('Hi SUKI support, I need help with...') }}" target="_blank" rel="noopener" class="{{ $class ?? 'btn-suki' }}">Contact support</a>

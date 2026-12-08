@@ -1,0 +1,1 @@
+@props(['name','label','options'=>[],'required'=>false])<div class="component-field"><label for="{{ $name }}">{{ $label }}</label><select id="{{ $name }}" name="{{ $name }}" @required($required) {{ $attributes }}>{{ $slot }}</select>@error($name)<span class="field-error">{{ $message }}</span>@enderror</div>

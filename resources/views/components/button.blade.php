@@ -1,0 +1,1 @@
+@props(['variant'=>'primary','type'=>'button'])<button type="{{ $type }}" {{ $attributes->class([$variant==='danger'?'btn-danger':($variant==='secondary'?'small-button':'btn-suki')]) }}>{{ $slot }}</button>
