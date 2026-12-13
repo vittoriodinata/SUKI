@@ -13,6 +13,7 @@ return Application::configure(basePath: dirname(__DIR__))
     )
     ->withMiddleware(function (Middleware $middleware): void {
         $middleware->alias(['role' => EnsureUserHasRole::class]);
+         $middleware->trustProxies(at: '*');
     })
     ->withCommands([__DIR__.'/../app/Console/Commands'])
     ->withExceptions(function (Exceptions $exceptions): void {
